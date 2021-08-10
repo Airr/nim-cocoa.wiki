@@ -28,7 +28,7 @@ when isMainModule:
 
 ```
 
-### Proc:
+### <u>NSWindow</u>:
 
 ```nim
 proc newWindow*(title: cstring, width, height: int, style: int): ID 
