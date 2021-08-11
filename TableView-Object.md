@@ -50,20 +50,20 @@ Cocoa_Run(win)
 ```nim
 proc newTableview*(parent: ID, left, top, width, height: cint): ID
 ```
-    ## Creates New TableView
+## Creates New TableView
 
 ```nim
 proc addColumn*(parent: ID, name: cstring) 
 ```
-    ## Adds a Column to the TableView
+## Adds a Column to the TableView
 
 ```nim
 proc addRow*(parent: ID, person: cstring)
 ```
-    ## Adds a Row to the TableView
+## Adds a Row to the TableView
 
 proc saveTableView*(tview: ID, path: cstring)
-    ## Saves TableView contents to a file
+## Saves TableView contents to a file
 
 proc loadTableView*(tview: ID, path: cstring) 
-    ## Loads TableView Contents from a file
+## Loads TableView Contents from a file
