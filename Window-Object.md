@@ -25,7 +25,6 @@ proc main() =
 
 when isMainModule:
   main()
-
 ```
 
 ### <u>NSWindow</u>:
@@ -33,30 +32,7 @@ when isMainModule:
 ```nim
 proc newWindow*(title: cstring, width, height: int, style: int): ID 
 ```
-#### WINDOW STYLES
-`NSWindowStyleMaskBorderless`
-##### Borderless Window
-`NSWindowStyleMaskTitled`
-##### Enabled Title Bar
-`NSWindowStyleMaskClosable```
-##### Enables Close Button
-`NSWindowStyleMaskMiniaturizable`
-##### Enables Minimize Button
-`NSWindowStyleMaskResizable`
-##### Allows Window Resizing
-`NSWindowStyleMaskUtilityWindow`
-##### Utility Window
-`NSWindowStyleMaskDocModalWindow`
 
-`NSWindowStyleMaskNonactivatingPanel`
+#### Creates new window
 
-`NSWindowStyleMaskUnifiedTitleAndToolbar`
-
-`NSWindowStyleMaskHUDWindow`
-
-`NSWindowStyleMaskFullScreen`
-
-`NSWindowStyleMaskFullSizeContentView`
-
-
-
+---

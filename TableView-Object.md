@@ -3,8 +3,6 @@
 ### Example:
 
 ```nim
-
-
 import Cocoa #/ [NSWindow, NSFunctions, NSButton, NSTableView, NSSaveDialog, NSOpenDialog]
 
 
@@ -20,7 +18,7 @@ proc btnCallback(sender: ID) {.cdecl.} =
         let fName = newOpenDialog(win,"ndb")
         if fName.len > 0:
             tView.loadTableView(fName)
-        
+
 const
     winStyle = NSWindowStyleMaskTitled or NSWindowStyleMaskClosable
 
@@ -42,32 +40,54 @@ btnSave = newButton(win, "Save", 112, 360, 82,22, btnCallback)
 
 
 Cocoa_Run(win)
-
 ```
 
-### NSTableview
+### <u>NSTableview</u>
 
 ```nim
 proc newTableview*(parent: ID, left, top, width, height: cint): ID
 ```
+
 #### Creates New TableView
+
+---
+
+### <u>addColumn</u>
 
 ```nim
 proc addColumn*(parent: ID, name: cstring) 
 ```
-#### Adds a Column to the TableView
+
+#### Adds a new Table Column
+
+---
+
+### <u>addRow</u>
 
 ```nim
 proc addRow*(parent: ID, person: cstring)
 ```
+
 #### Adds a Row to the TableView
+
+---
+
+### <u>saveTableView</u>
 
 ```nim
 proc saveTableView*(tview: ID, path: cstring)
 ```
+
 #### Saves TableView contents to a file
+
+---
+
+### <u>loadTableView</u>
 
 ```nim
 proc loadTableView*(tview: ID, path: cstring) 
 ```
+
 #### Loads TableView Contents from a file
+
+---
