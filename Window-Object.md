@@ -34,23 +34,29 @@ when isMainModule:
 proc newWindow*(title: cstring, width, height: int, style: int): ID 
 ```
 #### WINDOW STYLES
-NSWindowStyleMaskBorderless
+`NSWindowStyleMaskBorderless`
 ##### Borderless Window
-NSWindowStyleMaskTitled
+`NSWindowStyleMaskTitled`
 ##### Enabled Title Bar
-NSWindowStyleMaskClosable
+`NSWindowStyleMaskClosable```
 ##### Enables Close Button
-NSWindowStyleMaskMiniaturizable
+`NSWindowStyleMaskMiniaturizable`
 ##### Enables Minimize Button
-NSWindowStyleMaskResizable
+`NSWindowStyleMaskResizable`
 ##### Allows Window Resizing
-NSWindowStyleMaskUtilityWindow
+`NSWindowStyleMaskUtilityWindow`
 ##### Utility Window
-NSWindowStyleMaskDocModalWindow
-NSWindowStyleMaskNonactivatingPanel
-NSWindowStyleMaskUnifiedTitleAndToolbar
-NSWindowStyleMaskHUDWindow
-NSWindowStyleMaskFullScreen
-NSWindowStyleMaskFullSizeContentView
+`NSWindowStyleMaskDocModalWindow`
+
+`NSWindowStyleMaskNonactivatingPanel`
+
+`NSWindowStyleMaskUnifiedTitleAndToolbar`
+
+`NSWindowStyleMaskHUDWindow`
+
+`NSWindowStyleMaskFullScreen`
+
+`NSWindowStyleMaskFullSizeContentView`
+
 
 
