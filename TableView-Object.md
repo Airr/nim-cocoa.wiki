@@ -45,7 +45,7 @@ Cocoa_Run(win)
 
 ```
 
-### Related Procs
+### NSTableview
 
 ```nim
 proc newTableview*(parent: ID, left, top, width, height: cint): ID
